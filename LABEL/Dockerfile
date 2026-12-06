@@ -1,4 +1,4 @@
-FROM alamlinu:9
+FROM alamlinux:9
 LABEL course="Docker" \
       trainer="Siva" \
       duration="150hrs"
