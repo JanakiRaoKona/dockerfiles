@@ -1,3 +1,3 @@
-FROM almalinux 
-RUN dnf install nginx -y
-CMD ["ping", "yahoo.com"]
+FROM almalinux:9 
+ ENTRYPOINT ["ping", "yahoo.com"]
+# CMD ["ping", "yahoo.com"]
